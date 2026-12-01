@@ -1,0 +1,2 @@
+-- Create a TEMP view named answer with the requested columns.
+-- Write your query below.
