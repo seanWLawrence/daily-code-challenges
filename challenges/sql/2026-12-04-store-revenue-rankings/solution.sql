@@ -1,0 +1,1 @@
+-- Create a temporary view named answer.
